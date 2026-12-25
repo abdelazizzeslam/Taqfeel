@@ -1,24 +1,26 @@
 <div align="center">
 
-# Taqfeel — تَقفيل 🎓✨
+# تقفيل للمذاكرة - Taqfeel 🎓✨
 
 ### منهجك كله.. بذكاء واحد! 🚀
 
-**منصة Taqfeel بتحوّل سلايدات المحاضرات، فيديوهات اليوتيوب، وامتحانات الجامعات لفهم عميق وملخصات دقيقة، وتكون متاحة معاك في أي وقت ومن أي مكان. 📚✨**
+**الموقع الرسمي:** [**تقفيل للمذاكرة - Taqfeel**](https://taqfeel-website.vercel.app/) | [**Taqfeel Website**](https://taqfeel-website.vercel.app/)
 
-*An all-in-one AI academic companion built for university students — turning lecture slides, YouTube videos, and university exams into deep understanding, handwritten-style notes, and interactive practice across Web, Android, and iOS.*
+**منصة [تقفيل للمذاكرة - Taqfeel](https://taqfeel-website.vercel.app/) هي تطبيق ذكي للمذاكرة الجامعية يحوّل سلايدات المحاضرات، فيديوهات اليوتيوب، وامتحانات الجامعات لفهم عميق وملخصات دقيقة، متاح معك في أي وقت ومن أي مكان. 📚✨**
+
+*Visit the official [**Taqfeel Website**](https://taqfeel-website.vercel.app/) — an all-in-one AI academic study app built for university students, turning lecture slides, YouTube videos, and university exams into clear explanations, handwritten-style notes, and interactive practice across Web, Android, and iOS.*
 
 <br />
 
-[![Live Demo](https://img.shields.io/badge/Live_Demo-Visit_Taqfeel-8052FF?style=for-the-badge&logo=vercel&logoColor=white)](https://taqfeel-website.vercel.app/)
+[![Live Website](https://img.shields.io/badge/Live_Website-Taqfeel_Website-8052FF?style=for-the-badge&logo=vercel&logoColor=white)](https://taqfeel-website.vercel.app/)
 [![Anonymous Survey](https://img.shields.io/badge/Feedback_Survey-100%25_Anonymous-F59E0B?style=for-the-badge&logo=googleforms&logoColor=white)](https://forms.gle/jcHGk5D8zooTMrLu7)
 [![WhatsApp Community](https://img.shields.io/badge/WhatsApp_Community-Join_Now-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://chat.whatsapp.com/CLVZZBodWKh1BjHwvmCRRB)
 
 <br />
 
-| 🌐 **التجربة المباشرة (Live Demo)** | 📝 **استبيان الرأي (سري تماماً)** | 💬 **جروب الواتساب للكوميونتي** |
+| 🌐 **الموقع الرسمي (Live Website)** | 📝 **استبيان الرأي (سري تماماً)** | 💬 **جروب الواتساب للكوميونتي** |
 | :---: | :---: | :---: |
-| [**taqfeel-website.vercel.app**](https://taqfeel-website.vercel.app/) | [**شاركنا رأيك بسرية تامة**](https://forms.gle/jcHGk5D8zooTMrLu7) | [**انضم لمجتمع Taqfeel**](https://chat.whatsapp.com/CLVZZBodWKh1BjHwvmCRRB) |
+| [**تقفيل للمذاكرة - Taqfeel**](https://taqfeel-website.vercel.app/) | [**شاركنا رأيك بسرية تامة**](https://forms.gle/jcHGk5D8zooTMrLu7) | [**انضم لمجتمع Taqfeel**](https://chat.whatsapp.com/CLVZZBodWKh1BjHwvmCRRB) |
 
 </div>
 
